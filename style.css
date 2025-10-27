@@ -1,0 +1,110 @@
+:root {
+    --sentient-pink: #FF007A;
+    --dark-text: #333;
+    --light-text: #FFFFFF;
+    --background-color: #f4f4f4;
+    --color-true: #28a745; /* Green */
+}
+
+/* Base and Layout */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--background-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.widget-container {
+    max-width: 450px;
+    width: 90%;
+    padding: 30px;
+    background-color: var(--light-text);
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+h1 {
+    color: var(--dark-text);
+    margin-bottom: 25px;
+    font-size: 1.8em;
+}
+
+/* Fact Card */
+.fact-card {
+    background-color: var(--background-color);
+    border-left: 5px solid var(--sentient-pink);
+    border-radius: 8px;
+    padding: 20px;
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 25px;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.fact-icon {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+#fact-text {
+    font-size: 1.1em;
+    font-weight: 500;
+    color: var(--dark-text);
+}
+
+/* Controls */
+.widget-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.control-btn, .learn-more-btn {
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+    text-decoration: none;
+    display: block; /* Make sure <a> acts like a block button */
+}
+
+/* Get New Fact Button */
+.control-btn {
+    background-color: var(--sentient-pink);
+    color: var(--light-text);
+    border: none;
+}
+
+.control-btn:hover {
+    background-color: #e6006e;
+}
+
+/* Learn More Link Button */
+.learn-more-btn {
+    background-color: var(--color-true);
+    color: var(--light-text);
+    border: 1px solid var(--color-true);
+    margin-top: 10px;
+}
+
+.learn-more-btn:hover {
+    background-color: #218838;
+}
+
+.hidden {
+    display: none !important;
+}
